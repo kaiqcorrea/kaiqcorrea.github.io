@@ -1,7 +1,7 @@
 :root {
   --bg-color: #1f2937;
   --border-color: #6b7280;
-  --color: #ffffff;
+  --color: #f6f6f6;
   --pcolor: #a1a1a1;
   --box-shadow: #1f2937ec;
   --bg-image: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
@@ -132,7 +132,7 @@ a:active {
 }
 
 #name {
-  color: var(--color);
+  color: #ffffff;
   font-size: 1.25rem;
   font-weight: bold;
   line-height: 1.25;
@@ -1078,4 +1078,3 @@ aside {
     494px 1957px #fff, 1296px 431px #fff, 175px 1507px #fff, 831px 121px #fff,
     498px 1947px #fff, 617px 880px #fff, 240px 403px #fff;
 }
-
