@@ -105,7 +105,7 @@ a:active {
   text-decoration: initial;
 }
 
-#profile {
+main {
   align-items: center;
   display: flex;
   flex-direction: column;
