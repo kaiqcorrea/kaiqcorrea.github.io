@@ -1,11 +1,12 @@
 :root {
   --bg-color: #1f2937;
   --border-color: #6b7280;
-  --color: #ffffff;
+  --color: #f6f6f6;
   --pcolor: #a1a1a1;
   --box-shadow: #1f2937ec;
   --bg-image: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
-  --elo: #ffffff;
+  --elo: #f6f6f6;
+  --bg-card: #4b5563;
   --tvtime1: #393937;
   --tvtime2: #e6e6e6;
   --tvtime3: #dddddd;
@@ -392,7 +393,7 @@ aside {
 }
 
 .elo {
-  background: var(--border-color);
+  background: var(--bg-card);
   border-radius: 4px;
   color: var(--elo);
   font-family: Arial, Helvetica, sans-serif;
@@ -1076,4 +1077,3 @@ aside {
     494px 1957px #fff, 1296px 431px #fff, 175px 1507px #fff, 831px 121px #fff,
     498px 1947px #fff, 617px 880px #fff, 240px 403px #fff;
 }
-
