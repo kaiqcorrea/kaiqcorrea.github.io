@@ -3,11 +3,7 @@
 ### Share links to all your profiles and websites in one place.
 
 ## 📷 Preview
-
-### Desktop
-![Desktop](https://raw.githubusercontent.com/kaiqcorrea/kaiqcorrea.github.io/main/images/Desktop.png)
-### Mobile
-![Mobile](https://raw.githubusercontent.com/kaiqcorrea/kaiqcorrea.github.io/main/images/Mobile.png)
+![Desktop](https://raw.githubusercontent.com/kaiqcorrea/kaiqcorrea.github.io/main/images/preview.webp)
 
 ## 💭 About The Project
 
