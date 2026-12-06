@@ -2,8 +2,6 @@
 
 ### Share links to all your profiles and websites in one place.
 
-## 🌐 [Demo](https://kaiqcorrea.github.io/)
-
 ## 📷 Preview
 
 ### Desktop
