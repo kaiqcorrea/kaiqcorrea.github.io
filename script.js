@@ -1,4 +1,4 @@
-/* SCRIPT THEME */
+/* ========== THEME ========== */
 const $html = document.querySelector("html");
 const themeToggle = document.getElementById("theme-toggle");
 
@@ -70,3 +70,36 @@ function updateBackground() {
 }
 
 themeToggle.addEventListener("click", toggleTheme);
+
+const tabs = document.querySelectorAll(".media-tab");
+const previous = document.getElementById("media-prev");
+const next = document.getElementById("media-next");
+const initialTab = document.querySelector(".media-tab.active") ?? tabs[0];
+let shelf = document.getElementById(initialTab.dataset.tab);
+
+function updateControls() {
+  previous.disabled = shelf.scrollLeft <= 1;
+  next.disabled = shelf.scrollLeft + shelf.clientWidth >= shelf.scrollWidth - 1;
+}
+
+function selectMediaTab(selectedTab) {
+  shelf = document.getElementById(selectedTab.dataset.tab);
+  for (const tab of tabs) {
+    const selected = tab === selectedTab;
+    document.getElementById(tab.dataset.tab).hidden = !selected;
+    tab.classList.toggle("active", selected);
+    tab.setAttribute("aria-pressed", String(selected));
+  }
+  updateControls();
+}
+
+for (const tab of tabs) {
+  const panel = document.getElementById(tab.dataset.tab);
+  tab.setAttribute("aria-controls", panel.id);
+  panel.addEventListener("scroll", updateControls);
+  tab.addEventListener("click", () => selectMediaTab(tab));
+}
+previous.onclick = () => shelf.scrollBy({left: -shelf.clientWidth});
+next.onclick = () => shelf.scrollBy({left: shelf.clientWidth});
+new ResizeObserver(updateControls).observe(document.querySelector(".media-panel"));
+selectMediaTab(initialTab);
